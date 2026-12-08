@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://pds.nasa.gov/pds4/pds/v1/PDS4_PDS_1700.sch" schematypens="http://purl.oclc.org/dsdl/schematron" ?>
+<?xml-model href="https://pds.nasa.gov/pds4/disp/v1/PDS4_DISP_1700.sch" schematypens="http://purl.oclc.org/dsdl/schematron" ?>
+<?xml-model href="https://pds.nasa.gov/pds4/geom/v1/PDS4_GEOM_1700_1400.sch" schematypens="http://purl.oclc.org/dsdl/schematron" ?>
+<?xml-model href="https://pds.nasa.gov/pds4/orex/v1/orex_ldd_OREX_1000.sch" schematypens="http://purl.oclc.org/dsdl/schematron" ?>
+<Product_Observational
+    xmlns="http://pds.nasa.gov/pds4/pds/v1"
+    xmlns:pds="http://pds.nasa.gov/pds4/pds/v1"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:disp="http://pds.nasa.gov/pds4/disp/v1"
+    xmlns:geom="http://pds.nasa.gov/pds4/geom/v1"
+    xmlns:orex="http://pds.nasa.gov/pds4/mission/orex/v1"
+    xsi:schemaLocation=
+    "http://pds.nasa.gov/pds4/pds/v1 https://pds.nasa.gov/pds4/pds/v1/PDS4_PDS_1700.xsd
+    http://pds.nasa.gov/pds4/disp/v1 https://pds.nasa.gov/pds4/disp/v1/PDS4_DISP_1700.xsd
+    http://pds.nasa.gov/pds4/geom/v1 https://pds.nasa.gov/pds4/geom/v1/PDS4_GEOM_1700_1400.xsd
+    http://pds.nasa.gov/pds4/mission/orex/v1 https://pds.nasa.gov/pds4/mission/orex/v1/PDS4_OREX_1000.xsd">
+    <Identification_Area>
+        <logical_identifier>urn:nasa:pds:orex.ocams:data_calibrated:20181109t041446s435_pol_radl2pan.fits</logical_identifier>
+        <version_id>1.0</version_id>
+        <title>OSIRIS-REx OCAMS Level 2 (Calibrated) Radiance Science Image Data Product 2018-11-09T04:14:46.435Z</title>
+        <information_model_version>1.7.0.0</information_model_version>
+        <product_class>Product_Observational</product_class>
+        <Modification_History>
+            <Modification_Detail>
+                <modification_date>2019-02-01</modification_date>
+                <version_id>1.0</version_id>
+                <description>Initial version.</description>
+            </Modification_Detail>
+        </Modification_History>
+    </Identification_Area>
+    <Observation_Area>
+        <Time_Coordinates>
+            <start_date_time>2018-11-09T04:14:46.435Z</start_date_time>
+            <stop_date_time>2018-11-09T04:14:46.435Z</stop_date_time>
+        </Time_Coordinates>
+        <Primary_Result_Summary>
+            <purpose>Science</purpose>
+            <processing_level>Calibrated</processing_level>
+        </Primary_Result_Summary>
+        <Investigation_Area>
+            <name>OSIRIS-REx</name>
+            <type>Mission</type>
+            <Internal_Reference>
+                <lid_reference>urn:nasa:pds:context:investigation:mission.orex</lid_reference>
+                <reference_type>data_to_investigation</reference_type>
+            </Internal_Reference>
+        </Investigation_Area>
+        <Observing_System>
+            <name>OSIRIS-REx Camera Suite (OCAMS)</name>
+            <Observing_System_Component>
+                <name>OSIRIS-REx</name>
+                <type>Spacecraft</type>
+                <description>Origins, Spectral Interpretation, Resource Identification, Security - Regolith Explorer Spacecraft</description>
+                <Internal_Reference>
+                    <lid_reference>urn:nasa:pds:context:instrument_host:spacecraft.orex</lid_reference>
+                    <reference_type>is_instrument_host</reference_type>
+                </Internal_Reference>
+            </Observing_System_Component>
+            <Observing_System_Component>
+                <name>OCAMS</name>
+                <type>Instrument</type>
+                <Internal_Reference>
+                    <lid_reference>urn:nasa:pds:context:instrument:ocams.orex</lid_reference>
+                    <reference_type>is_instrument</reference_type>
+                </Internal_Reference>
+            </Observing_System_Component>
+        </Observing_System>
+        <Target_Identification>
+            <name>(101955) Bennu</name>
+            <alternate_designation>1999 RQ36</alternate_designation>
+            <type>Asteroid</type>
+            <Internal_Reference>
+                <lid_reference>urn:nasa:pds:context:target:asteroid.101955_bennu</lid_reference>
+                <reference_type>data_to_target</reference_type>
+            </Internal_Reference>
+        </Target_Identification>
+        <Mission_Area>
+            <orex:data_processing_information>
+                <orex:control_file>control.csv</orex:control_file>
+                <orex:creator>SPOC-3cad2ebba3a4d7959a00e71eb3be99ffa0a5886d</orex:creator>
+                <orex:data_source>FLIGHT</orex:data_source>
+                <orex:dispornt>bottom-left</orex:dispornt>
+                <orex:file_creation>2019-04-05T02:06:19.743Z</orex:file_creation>
+                <orex:linearity_limit>8.99675449864</orex:linearity_limit>
+                <orex:max_pixel_value>6.84755</orex:max_pixel_value>
+                <orex:min_pixel_value>-0.0706543</orex:min_pixel_value>
+                <orex:ocams_pl_ver>59e53cb573c589b0e53257f297dde0dfe1056fe7</orex:ocams_pl_ver>
+                <orex:proc_desc_flag>1</orex:proc_desc_flag>
+                <orex:rad_units>Radiance (W/m^2/sr)</orex:rad_units>
+                <orex:saturation_limit>14.0375074926</orex:saturation_limit>
+                <orex:spoc_version>3cad2ebba3a4d7959a00e71eb3be99ffa0a5886d</orex:spoc_version>
+            </orex:data_processing_information>
+            <orex:data_quality>
+                <orex:ckqual>RECONSTRUCT</orex:ckqual>
+                <orex:meta_ker>spoc-digest-2018-11-12T00_54_17.713Z.mk</orex:meta_ker>
+                <orex:misspxla>0</orex:misspxla>
+                <orex:quality_flag>0</orex:quality_flag>
+            </orex:data_quality>
+            <orex:time>
+                <orex:date_of_observation>2018-11-09T04:14:46.435Z</orex:date_of_observation>
+                <orex:delta_obs unit="s">0.0016123375</orex:delta_obs>
+                <orex:effective_exposure>2.18067497044</orex:effective_exposure>
+                <orex:exposec unit="s">0.003224675</orex:exposec>
+                <orex:exposure unit="ms">3.224675</orex:exposure>
+                <orex:ground_receipt_time>2018-11-09T15:15:58.888Z</orex:ground_receipt_time>
+                <orex:mid_obs>2018-11-09T04:14:46.436Z</orex:mid_obs>
+                <orex:mid_obs_et unit="s">595008955.61863</orex:mid_obs_et>
+                <orex:sclk_string>3/0595008855.37454</orex:sclk_string>
+            </orex:time>
+            <orex:mission_information>
+                <orex:mission_phase_identifier>app</orex:mission_phase_identifier>
+                <orex:mission_phase_name>Approach</orex:mission_phase_name>
+            </orex:mission_information>
+            <orex:instrument_telemetry_identification>
+                <orex:apid>76</orex:apid>
+            </orex:instrument_telemetry_identification>
+            <orex:spatial>
+                <orex:bennana unit="deg">264.396465350945</orex:bennana>
+                <orex:bennu_dec unit="deg">1.30936586614978</orex:bennu_dec>
+                <orex:bennu_naxis1_offset unit="pixel">-45.5096720407984</orex:bennu_naxis1_offset>
+                <orex:bennu_naxis2_offset unit="pixel">-8.86328453576401</orex:bennu_naxis2_offset>
+                <orex:bennu_ra unit="deg">2.51126916906616</orex:bennu_ra>
+                <orex:bennu_radec_quality>BEST:  SPK</orex:bennu_radec_quality>
+                <orex:bennu_radec_target>BENNU</orex:bennu_radec_target>
+                <orex:boresight_lat>-23.2376735640225</orex:boresight_lat>
+                <orex:boresight_lon>-86.2251508746249</orex:boresight_lon>
+                <orex:cd1_1 unit="deg">-0.000391524575648546</orex:cd1_1>
+                <orex:cd1_2 unit="deg">0.000668345141901634</orex:cd1_2>
+                <orex:cd2_1 unit="deg">0.000668345141901634</orex:cd2_1>
+                <orex:cd2_2 unit="deg">0.000391524575648546</orex:cd2_2>
+                <orex:ctype1>RA---TAN</orex:ctype1>
+                <orex:ctype2>DEC--TAN</orex:ctype2>
+                <orex:cunit1 unit="deg">deg</orex:cunit1>
+                <orex:cunit2 unit="deg">deg</orex:cunit2>
+                <orex:equinox>2000</orex:equinox>
+                <orex:object>BENNU</orex:object>
+                <orex:radesys>ICRS</orex:radesys>
+                <orex:sc2sun_phi_deg unit="deg">-82.6196501901794</orex:sc2sun_phi_deg>
+                <orex:sc2sun_range_km unit="km">152291534.069783</orex:sc2sun_range_km>
+                <orex:sc2sun_theta_deg unit="deg">0.0125932367766849</orex:sc2sun_theta_deg>
+                <orex:sc2sun_uvx>0.128455481852034</orex:sc2sun_uvx>
+                <orex:sc2sun_uvy>0.0000282336733704073</orex:sc2sun_uvy>
+                <orex:sc2sun_uvz>-0.991715275865518</orex:sc2sun_uvz>
+            </orex:spatial>
+            <orex:ocm_instrument_attributes>
+                <orex:camera_id>2</orex:camera_id>
+                <orex:detector_mode>13</orex:detector_mode>
+                <orex:filtname>PAN</orex:filtname>
+                <orex:lut>0</orex:lut>
+                <orex:mapcam_ccd_temp_x unit="degC">-23.649855465974</orex:mapcam_ccd_temp_x>
+                <orex:mapcam_fwh_temp_x unit="degC">-25.007557617206</orex:mapcam_fwh_temp_x>
+                <orex:mapcam_fwm_temp_x unit="degC">-24.8640152218612</orex:mapcam_fwm_temp_x>
+                <orex:mapcam_len_temp_x unit="degC">-31.6511611095917</orex:mapcam_len_temp_x>
+                <orex:mapcam_roe_temp_x unit="degC">-22.8598627799643</orex:mapcam_roe_temp_x>
+                <orex:motor_pos>17371</orex:motor_pos>
+                <orex:polycam_ccd_temp_x unit="degC">-22.7106916052336</orex:polycam_ccd_temp_x>
+                <orex:polycam_foh_temp_x unit="degC">-25.7366560989715</orex:polycam_foh_temp_x>
+                <orex:polycam_fom_temp_x unit="degC">-23.7756067236362</orex:polycam_fom_temp_x>
+                <orex:polycam_mirror_1_temp_x unit="degC">-26.409969080604</orex:polycam_mirror_1_temp_x>
+                <orex:polycam_roe_temp_x unit="degC">-18.2078493837938</orex:polycam_roe_temp_x>
+                <orex:readout_mode>1</orex:readout_mode>
+                <orex:samcam_ccd_temp_x unit="degC">-18.3454360187323</orex:samcam_ccd_temp_x>
+                <orex:samcam_fwh_temp_x unit="degC">-26.10863738149</orex:samcam_fwh_temp_x>
+                <orex:samcam_fwm_temp_x unit="degC">-25.8477147447437</orex:samcam_fwm_temp_x>
+                <orex:samcam_len_temp_x unit="degC">-24.8282445457563</orex:samcam_len_temp_x>
+                <orex:samcam_roe_temp_x unit="degC">-21.5204405197199</orex:samcam_roe_temp_x>
+                <orex:secondary_ik_num>-64593</orex:secondary_ik_num>
+                <orex:seconds_raw unit="s">595008855</orex:seconds_raw>
+                <orex:subseconds_raw>5715</orex:subseconds_raw>
+            </orex:ocm_instrument_attributes>
+            <orex:common_instrument_attributes>
+                <orex:image_id>8104</orex:image_id>
+            </orex:common_instrument_attributes>
+            <orex:ocm_image_properties>
+                <orex:image_type_code>LIGHT</orex:image_type_code>
+            </orex:ocm_image_properties>
+        </Mission_Area>
+        <Discipline_Area>
+            <disp:Display_Settings>
+                <Local_Internal_Reference>
+                    <local_identifier_reference>Radiometrically Calibrated Active Array</local_identifier_reference>
+                    <local_reference_type>display_settings_to_array</local_reference_type>
+                </Local_Internal_Reference>
+                <disp:Display_Direction>
+                    <disp:horizontal_display_axis>Sample</disp:horizontal_display_axis>
+                    <disp:horizontal_display_direction>Left to Right</disp:horizontal_display_direction>
+                    <disp:vertical_display_axis>Line</disp:vertical_display_axis>
+                    <disp:vertical_display_direction>Bottom to Top</disp:vertical_display_direction>
+                </disp:Display_Direction>
+            </disp:Display_Settings>
+            <geom:Geometry>
+                <geom:SPICE_Kernel_Files>
+                    <geom:SPICE_Kernel_Identification>
+                        <geom:kernel_type>MK</geom:kernel_type>
+                        <geom:spice_kernel_file_name>spoc-digest-2018-11-12T00_54_17.713Z.mk</geom:spice_kernel_file_name>
+                        <geom:kernel_provenance>Reconstructed</geom:kernel_provenance>
+                    </geom:SPICE_Kernel_Identification>
+                </geom:SPICE_Kernel_Files>
+                <geom:Image_Display_Geometry>
+                    <geom:Display_Direction>
+                        <geom:horizontal_display_axis>Sample</geom:horizontal_display_axis>
+                        <geom:horizontal_display_direction>Left to Right</geom:horizontal_display_direction>
+                        <geom:vertical_display_axis>Line</geom:vertical_display_axis>
+                        <geom:vertical_display_direction>Bottom to Top</geom:vertical_display_direction>
+                    </geom:Display_Direction>
+                    <geom:Object_Orientation_RA_Dec>
+                        <geom:Reference_Pixel>
+                            <geom:vertical_coordinate_pixel unit="pixel">512.5</geom:vertical_coordinate_pixel>
+                            <geom:horizontal_coordinate_pixel unit="pixel">512.5</geom:horizontal_coordinate_pixel>
+                        </geom:Reference_Pixel>
+                        <geom:right_ascension_angle unit="deg">2.49937164285005</geom:right_ascension_angle>
+                        <geom:declination_angle unit="deg">1.34325225235291</geom:declination_angle>
+                        <geom:celestial_north_clock_angle unit="deg">59.6377179967427</geom:celestial_north_clock_angle>
+                        <geom:Reference_Frame_Identification>
+                            <geom:frame_spice_name>J2000</geom:frame_spice_name>
+                        </geom:Reference_Frame_Identification>
+                    </geom:Object_Orientation_RA_Dec>
+                    <geom:Quaternion_Plus_To_From>
+                        <geom:qcos>0.342940676965835</geom:qcos>
+                        <geom:qsin1>0.598030474257808</geom:qsin1>
+                        <geom:qsin2>0.362055824216446</geom:qsin2>
+                        <geom:qsin3>0.627428740250354</geom:qsin3>
+                        <geom:Rotate_From>
+                            <geom:frame_spice_name>J2000</geom:frame_spice_name>
+                        </geom:Rotate_From>
+                        <geom:Rotate_To>
+                            <geom:frame_spice_name>Spacecraft</geom:frame_spice_name>
+                        </geom:Rotate_To>
+                    </geom:Quaternion_Plus_To_From>
+                    <geom:Quaternion_Plus_To_From>
+                        <geom:qcos>0.342092712833881</geom:qcos>
+                        <geom:qsin1>0.598531491596191</geom:qsin1>
+                        <geom:qsin2>0.360609262352486</geom:qsin2>
+                        <geom:qsin3>0.628246439941517</geom:qsin3>
+                        <geom:Rotate_From>
+                            <geom:frame_spice_name>J2000</geom:frame_spice_name>
+                        </geom:Rotate_From>
+                        <geom:Rotate_To>
+                            <geom:frame_spice_name>Instrument</geom:frame_spice_name>
+                        </geom:Rotate_To>
+                    </geom:Quaternion_Plus_To_From>
+                </geom:Image_Display_Geometry>
+                <geom:Geometry_Orbiter>
+                    <geom:geometry_reference_time_utc>2018-11-09T04:14:46.436Z</geom:geometry_reference_time_utc>
+                    <geom:geometry_reference_time_tdb unit="s">595008955.61863</geom:geometry_reference_time_tdb>
+                </geom:Geometry_Orbiter>
+            </geom:Geometry>
+        </Discipline_Area>
+    </Observation_Area>
+    <Reference_List>
+        <Internal_Reference>
+            <lidvid_reference>urn:nasa:pds:orex.ocams:calibration:ocams_pol_l_all_3p224675_bd_20181109t030000_20181109t110000_v002.fits::1.0</lidvid_reference>
+            <reference_type>data_to_calibration_product</reference_type>
+            <comment>Dark file used in processing. The file can be found in the OCAMS calibration collection.</comment>
+        </Internal_Reference>
+        <Internal_Reference>
+            <lidvid_reference>urn:nasa:pds:orex.ocams:calibration:ocams_pol_a_pan_ff_20150120t000000_20500101t000000_v002.fits::1.0</lidvid_reference>
+            <reference_type>data_to_calibration_product</reference_type>
+            <comment>Flat file used in processing. The file can be found in the OCAMS calibration collection.</comment>
+        </Internal_Reference>
+        <Internal_Reference>
+            <lidvid_reference>urn:nasa:pds:orex.ocams:calibration:ocams_pol_a_pan_r_20180817t000000_20500101t000000_v003.fits::1.0</lidvid_reference>
+            <reference_type>data_to_calibration_product</reference_type>
+            <comment>Radiometric Calibration file used in processing. The file can be found in the OCAMS calibration collection.</comment>
+        </Internal_Reference>
+        <Internal_Reference>
+            <lidvid_reference>urn:nasa:pds:orex.ocams:data_raw:20181109t041446s435_pol_l0pan.fits::1.0</lidvid_reference>
+            <reference_type>data_to_raw_product</reference_type>
+            <comment>The lidvid_reference is the identifier of the raw data product from which this data product has been derived.</comment>
+        </Internal_Reference>
+        <Internal_Reference>
+            <lidvid_reference>urn:nasa:pds:orex.ocams:data_reduced:20181109t041446s435_pol_l1pan.fits::1.0</lidvid_reference>
+            <reference_type>data_to_associate</reference_type>
+            <comment>The lidvid_reference is the identifier of the reduced or converted data product form which this data product has been derived.</comment>
+        </Internal_Reference>
+    </Reference_List>
+    <File_Area_Observational>
+        <File>
+            <file_name>20181109T041446S435_pol_radL2pan.fits</file_name>
+            <creation_date_time>2019-04-05T02:06:19.789Z</creation_date_time>
+            <file_size unit="byte">4207680</file_size>
+        </File>
+        <Header>
+            <offset unit="byte">0</offset>
+            <object_length unit="byte">11520</object_length>
+            <parsing_standard_id>FITS 3.0</parsing_standard_id>
+        </Header>
+        <Array_2D_Image>
+            <local_identifier>Radiometrically Calibrated Active Array</local_identifier>
+            <offset unit="byte">11520</offset>
+            <axes>2</axes>
+            <axis_index_order>Last Index Fastest</axis_index_order>
+            <description>The OCAMS image format contains the 1024 by 1024 active array radiometrically corrected image in units of radiance (W m-2sr-1) or spectral radiance (W m-2sr-1μm-1).</description>
+            <Element_Array>
+                <data_type>IEEE754MSBSingle</data_type>
+                <unit>W*m**-2*sr**-1</unit>
+            </Element_Array>
+            <Axis_Array>
+                <axis_name>Line</axis_name>
+                <elements>1024</elements>
+                <sequence_number>1</sequence_number>
+            </Axis_Array>
+            <Axis_Array>
+                <axis_name>Sample</axis_name>
+                <elements>1024</elements>
+                <sequence_number>2</sequence_number>
+            </Axis_Array>
+        </Array_2D_Image>
+    </File_Area_Observational>
+</Product_Observational>
